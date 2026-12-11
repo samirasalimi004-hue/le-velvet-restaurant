@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Velvet, restaurante francés de cocina elegante y sofisticada.">
+    <title>Le Velvet | Restaurante Francés</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">LE VELVET</h1>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+            &#9776;
+        </button>
+
+        <nav id="nav-menu" class="nav-menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <h2>El arte de la gastronomía francesa</h2>
+            <p>Una experiencia elegante, única e inolvidable.</p>
+            <button type="button" class="btn open-reserva-modal">Reservar una mesa</button>
+        </section>
+
+        <section id="nosotros" class="about">
+            <h2>Sobre nosotros</h2>
+            <p>Descubre la elegancia y el sabor de la cocina francesa tradicional con un toque moderno y sofisticado, elaborada con ingredientes de temporada y atención al detalle.</p>
+        </section>
+
+        <section id="menu" class="menu">
+            <h2>Nuestro menú</h2>
+            <p>Descubre una selección de nuestros platos especiales.</p>
+
+            <div class="menu-filters" role="group" aria-label="Filtrar menú por categoría">
+                <button type="button" class="filter-btn active" data-category="todos">Todos</button>
+                <button type="button" class="filter-btn" data-category="entrantes">Entrantes</button>
+                <button type="button" class="filter-btn" data-category="principales">Principales</button>
+                <button type="button" class="filter-btn" data-category="postres">Postres</button>
+                <button type="button" class="filter-btn" data-category="bebidas">Bebidas</button>
+            </div>
+
+            <div class="menu-items">
+                <article class="menu-card" data-category="entrantes">
+                    <img src="images/soupe-oignon.jpg" alt="Soupe à l'Oignon" class="menu-img">
+                    <h3>Soupe à l'Oignon</h3>
+                    <p>Clásica sopa de cebolla caramelizada gratinada con queso Gruyère.</p>
+                    <span>14€</span>
+                </article>
+
+                <article class="menu-card" data-category="entrantes">
+                    <img src="images/Carpaccio de Saint-Jacques.jpg" alt="Carpaccio de Saint-Jacques" class="menu-img">
+                    <h3>Carpaccio de Saint-Jacques</h3>
+                    <p>Vieiras frescas en láminas finas con aceite de oliva, limón y eneldo.</p>
+                    <span>17€</span>
+                </article>
+
+                <article class="menu-card" data-category="principales">
+                    <img src="images/boeuf-bourguignon.jpg" alt="Boeuf Bourguignon" class="menu-img">
+                    <h3>Boeuf Bourguignon</h3>
+                    <p>Estofado de ternera cocinado a fuego lento en vino tinto y hierbas aromáticas.</p>
+                    <span>26€</span>
+                </article>
+
+                <article class="menu-card" data-category="principales">
+                    <img src="images/canard-à-l'orange.jpg" alt="Canard à l'Orange" class="menu-img">
+                    <h3>Canard à l'Orange</h3>
+                    <p>Magret de pato dorado con salsa cítrica de naranja y guarnición de temporada.</p>
+                    <span>28€</span>
+                </article>
+
+                <article class="menu-card" data-category="postres">
+                    <img src="images/crème-brûlée.jpg" alt="Crème Brûlée" class="menu-img">
+                    <h3>Crème Brûlée</h3>
+                    <p>Crema suave de vainilla de Madagascar con una capa crujiente de azúcar caramelizado.</p>
+                    <span>11€</span>
+                </article>
+
+                <article class="menu-card" data-category="postres">
+                    <img src="images/tarte-tatin.jpg" alt="Tarte Tatin" class="menu-img">
+                    <h3>Tarte Tatin</h3>
+                    <p>Tarta tradicional de manzana caramelizada servida tibia con crema fraîche.</p>
+                    <span>12€</span>
+                </article>
+
+                <article class="menu-card" data-category="bebidas">
+                    <img src="images/vin-rouge.jpg" alt="Copa de Vino Tinto de Burdeos" class="menu-img">
+                    <h3>Vino Tinto de Burdeos</h3>
+                    <p>Copa de selección francesa con notas a frutos rojos, roble y especias suaves.</p>
+                    <span>9€</span>
+                </article>
+
+                <article class="menu-card" data-category="bebidas">
+                    <img src="images/champagne.jpg" alt="Copa de Champagne Brut" class="menu-img">
+                    <h3>Champagne Brut</h3>
+                    <p>Burbuja fina y elegante con aromas cítricos y toque fresco ideal para brindar.</p>
+                    <span>13€</span>
+                </article>
+
+                <article class="menu-card" data-category="bebidas">
+                    <img src="images/cocktail-velvet.jpg" alt="Cóctel Velvet Spritz" class="menu-img">
+                    <h3>Velvet Spritz</h3>
+                    <p>Mezcla aromática con cítricos, toque de frambuesa y acabado ligeramente espumoso.</p>
+                    <span>10€</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <h2>Contacto y reservas</h2>
+            <p>Estamos deseando recibirte. Haz tu reserva aquí:</p>
+
+            <form id="reserva-form" class="reserva-form">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="tel" placeholder="Teléfono (ej. +34 600 000 000)" required>
+                <input type="date" required>
+                <input type="number" placeholder="Número de personas" min="1" max="12" required>
+                <button type="submit" class="btn">Confirmar Reserva</button>
+            </form>
+
+            <div class="reservas-guardadas">
+                <div class="reservas-header">
+                    <h3>Reservas guardadas</h3>
+                    <button type="button" id="limpiar-reservas" class="btn-secondary">Borrar historial</button>
+                </div>
+                <ul id="lista-reservas" class="lista-reservas"></ul>
+            </div>
+
+            <div class="info-extra">
+                <p><strong>Dirección:</strong> Calle Ejemplo 12, Madrid</p>
+                <p><strong>Horario:</strong> Martes a Domingo, 13:00 - 23:30</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal de reserva rápida -->
+    <div id="reserva-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button type="button" id="close-modal" class="modal-close" aria-label="Cerrar ventana">&times;</button>
+            <h3>Reservar en Le Velvet</h3>
+            <p>Elige tu fecha y número de comensales.</p>
+
+            <form id="modal-reserva-form" class="reserva-form">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="tel" placeholder="Teléfono (ej. +34 600 000 000)" required>
+                <input type="date" required>
+                <input type="number" placeholder="Número de personas" min="1" max="12" required>
+                <button type="submit" class="btn">Enviar solicitud</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Le Velvet. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
